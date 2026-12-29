@@ -1,70 +1,113 @@
-# Getting Started with Create React App
+# Dev@Deakin – Developer Learning and Knowledge-Sharing Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack web application developed as part of a software engineering unit at Deakin University. The platform provides a space for developers to discover programming resources, publish technical questions and articles, and access additional learning features.
 
-## Available Scripts
+## Overview
 
-In the project directory, you can run:
+Dev@Deakin is a developer-focused learning and knowledge-sharing platform designed to bring programming resources and technical discussions together in one application.
 
-### `npm start`
+The application supports content discovery, user authentication, question and article publishing, and premium membership functionality.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Learning and Content Discovery
+- Homepage featuring programming articles and tutorials.
+- Dedicated content discovery and navigation.
+- Developer-focused learning resources.
 
-### `npm test`
+### User Authentication
+- User registration and login.
+- Firebase Authentication integration.
+- User account functionality.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Questions and Articles
+- Create and publish technical questions.
+- Publish programming articles with abstracts and full content.
+- Add tags and image attachments.
+- Browse and search published content.
+- Filter content by publication date.
+- Expand posts to view additional information.
 
-### `npm run build`
+### Content Management
+- Create and edit content.
+- CodeMirror editor integration.
+- Firebase Firestore data persistence.
+- Firebase Storage integration for uploaded images.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Premium Features
+- Subscription pricing interface.
+- Stripe payment integration.
+- Premium feature access.
+- Additional application features, including themes and analytics.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Technology Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+| Category | Technologies |
+|---|---|
+| Frontend | React 18, JavaScript, React Router |
+| Backend | Node.js, Express.js |
+| Authentication | Firebase Authentication |
+| Database | Cloud Firestore |
+| File Storage | Firebase Storage |
+| Payment Integration | Stripe |
+| Email Integration | SendGrid |
+| Code Editing | CodeMirror |
+| Development Tools | Git, GitHub, npm |
 
-### `npm run eject`
+## Application Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The application follows a component-based React architecture.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- **Pages:** Application routes and page-level functionality.
+- **Components:** Reusable interface elements and content components.
+- **Styles:** Page-specific and shared styling.
+- **Firebase:** Configuration and integration with Firebase services.
+- **Backend:** Server-side functionality and external service integrations.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Running Locally
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Prerequisites
 
-## Learn More
+- Node.js
+- npm
+- Git
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Installation
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. Clone the repository:
 
-### Code Splitting
+   ```bash
+   git clone https://github.com/Paarthipa/Dev-Deakin.git
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+2. Navigate to the project directory:
 
-### Analyzing the Bundle Size
+   ```bash
+   cd Dev-Deakin
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+3. Install dependencies:
 
-### Making a Progressive Web App
+   ```bash
+   npm install
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+4. Configure the required Firebase and external service credentials using the project's configuration requirements. Never commit private credentials or API keys.
 
-### Advanced Configuration
+5. Start the development server:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+   ```bash
+   npm start
+   ```
 
-### Deployment
+The application should be available at `http://localhost:3000` when using the default Create React App configuration.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Project Context
 
-### `npm run build` fails to minify
+Developed as part of undergraduate Software Engineering studies at Deakin University.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The project provided practical experience in frontend development, application architecture, integrating backend services, managing application data, and working with third-party integrations.
+
+## Repository
+
+[View the source code on GitHub](https://github.com/Paarthipa/Dev-Deakin)
